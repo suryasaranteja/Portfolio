@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Surya Saran Teja | Software Developer</title>
+    <meta
+      name="description"
+      content="Surya Saran Teja is a software developer and Java full-stack developer building web applications with Java, Spring Boot, React, and modern backend technologies."
+    />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph: static on purpose, because link previewers do not run JavaScript -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Surya Saran Teja | Software Developer" />
+    <meta
+      property="og:description"
+      content="Java full-stack developer building reliable, user-friendly web applications."
+    />
+    <!-- TODO: add og:url and og:image once the site has its final domain and preview image -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          var dark = saved === 'dark' // white by default; dark only if chosen
+          if (dark) document.documentElement.classList.add('dark')
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
